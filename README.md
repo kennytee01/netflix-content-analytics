@@ -17,7 +17,8 @@ Leadership needed a clear view into Netflix's content catalog — how much conte
 
 Netflix Titles Dataset. Data as of May 19, 2024.
 Source: [Netflix Movies and TV Shows — Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows)
-Cleaned Dataset; Netflix Cleaned - (netflix_clean.csv)
+
+Cleaned Dataset; Netflix Cleaned - [`/csv/netflix_clean.csv`](./netflix_clean.csv).
 
 - Raw records: 8,807
 - Columns: 12 (plus 1 derived column added during cleaning)
