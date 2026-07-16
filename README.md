@@ -106,7 +106,7 @@ Several rows had duration values entered into the rating field, suggesting a for
 
 ## Dashboard
 
-![Online Content Analytics Dashboard](./screenshots/01_dashboard_overview.png)
+![Online Content Analytics Dashboard](./screenshots01_dashboard_overview.png)
 
 ## Limitations
 
